@@ -17,6 +17,9 @@ SITE_DESC  = "Slow, seasonal recipes and the stories that go with them."
 
 # ---- Newest first. date = when published (YYYY-MM-DD). ----
 RECIPES = [
+  {"slug":"sticky-toffee-pudding","title":"Sticky Toffee Pudding",
+   "category":"Sweets","date":"2026-12-06",
+   "description":"Dates, brown sugar, and a sauce you'll want to drink from the pan."},
   {"slug":"baklava","title":"Baklava",
    "category":"Sweets","date":"2026-11-22",
    "description":"Paper-thin layers, honey syrup, and a long argument about who made it first."},
