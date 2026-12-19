@@ -17,6 +17,9 @@ SITE_DESC  = "Slow, seasonal recipes and the stories that go with them."
 
 # ---- Newest first. date = when published (YYYY-MM-DD). ----
 RECIPES = [
+  {"slug":"calcutta-christmas-cake","title":"Calcutta Christmas Cake",
+   "category":"Sweets","date":"2026-12-19",
+   "description":"Borodin'er cake, without the rum: candied peel, four nuts and a saffron syrup."},
   {"slug":"sticky-toffee-pudding","title":"Sticky Toffee Pudding",
    "category":"Sweets","date":"2026-12-06",
    "description":"Dates, brown sugar, and a sauce you'll want to drink from the pan."},
